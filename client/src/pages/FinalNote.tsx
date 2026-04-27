@@ -67,7 +67,7 @@ export default function FinalNote() {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
 
-  const fullText = "Kabhi kabhi lagta hai…tum meri life ka wo hissa ho jiske bina sab kuch adhura hai.Distance zaroor hai humare beech,par sach ye hai tum hamesha mere dil ke sabse kareeb ho.Ye chhota sa surprise bas ek gift nahi…meri un feelings ka hissa hainjo main tumhe keh nahi paata... 5 May ko jab ye tum tak pahunche…bas ek pal ke liye mehsoos karna,jaise main khud tumhare paas hoon... Aur haan… muskura dena...😊 kyunki tumhari smile hi meri sabse badi khushi hai...❤️ Missing you so much my real feelings...🥹";
+  const fullText = "Kabhi kabhi lagta hai…tum meri life ka wo hissa ho jiske bina sab kuch adhura hai.Distance zaroor hai humare beech,par sach ye hai tum hamesha mere dil ke sabse kareeb ho.Ye chhota sa surprise bas ek gift nahi…meri un feelings ka hissa hain jo main tumhe keh nahi paata... 5th May ko jab ye tum tak pahunche…bas ek pal ke liye mehsoos karna,jaise main khud tumhare paas hoon... Aur haan… muskura dena. kyunki tumhari smile hi meri sabse badi khushi hai. Missing you so much cutie that is my real feelings for you...🥹";
 
   // Optimized typing effect
   useEffect(() => {
@@ -266,7 +266,7 @@ export default function FinalNote() {
           </motion.p>
           
           <p className="text-xs sm:text-sm text-gray-500 italic">
-            NIkhil Anand © 2026 All right reserved
+            © Nikhil Anand 2026 All right reserved
           </p>
         </motion.div>
       </div>
